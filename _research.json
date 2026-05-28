@@ -1,0 +1,88 @@
+{
+  "topic": "Telegram bot for copy-trading that automatically copies trades of smart wallets on Solana DEX",
+  "category": "Solana DEX copy-trading Telegram bot",
+  "audience": "Crypto traders and investors who want to automate copy-trading of profitable wallet strategies on Solana",
+  "competitors": [
+    {
+      "name": "Trojan on Solana",
+      "url": "https://trojanonsolana.com",
+      "docsUrl": "https://docs.trojanonsolana.com",
+      "verified": true
+    },
+    {
+      "name": "Maestro",
+      "url": "https://maestrobots.com",
+      "docsUrl": null,
+      "verified": false
+    },
+    {
+      "name": "GMGN AI",
+      "url": "https://gmgn.ai",
+      "docsUrl": null,
+      "verified": false
+    },
+    {
+      "name": "BullX NEO",
+      "url": "https://bullx.io",
+      "docsUrl": null,
+      "verified": false
+    },
+    {
+      "name": "Axiom Trade",
+      "url": "https://axiom.trade",
+      "docsUrl": null,
+      "verified": false
+    }
+  ],
+  "commonSections": [
+    "getting-started",
+    "wallet-setup",
+    "copy-trade-configuration",
+    "token-filters",
+    "risk-management",
+    "multi-wallet",
+    "command-reference",
+    "faq"
+  ],
+  "domainTerms": [
+    "copy trading",
+    "target wallet",
+    "smart wallet",
+    "copy allocation",
+    "slippage tolerance",
+    "priority fee",
+    "MEV protection",
+    "sandwich attack",
+    "Jito bundle",
+    "token filter",
+    "renounced mint",
+    "liquidity threshold",
+    "market cap filter",
+    "burner wallet",
+    "sniping",
+    "DEX",
+    "Raydium",
+    "Orca",
+    "Jupiter",
+    "Pump.fun",
+    "Meteora",
+    "non-custodial",
+    "on-chain analytics",
+    "realized PnL",
+    "win rate",
+    "copy lag",
+    "RPC node",
+    "daily loss limit",
+    "position",
+    "duplicate buys"
+  ],
+  "toneSignals": [
+    "second person",
+    "action-oriented headings",
+    "command examples in code blocks",
+    "risk warnings woven into feature descriptions",
+    "minimal jargon with brief inline definitions",
+    "table-heavy for feature comparisons",
+    "screenshot-heavy in competitor docs (not replicated here)"
+  ]
+}
